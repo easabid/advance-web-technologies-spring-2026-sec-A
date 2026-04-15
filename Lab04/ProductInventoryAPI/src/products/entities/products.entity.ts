@@ -14,7 +14,7 @@ export class Products {
   @Column()
   name: string;
 
-  @Column({ nullable: true })
+  @Column({ type: 'text', nullable: true })
   description: string | null;
 
   @Column({ type: 'decimal', precision: 10, scale: 2 })

@@ -8,12 +8,8 @@ import { ProductsModule } from './products/products.module';
   imports: [
     ProductsModule,
     TypeOrmModule.forRoot({
-      type: 'postgres',
-      host: 'localhost',
-      port: 5432,
-      username: 'postgres',
-      password: 'your_password',
-      database: 'product_inventory_db',
+      type: 'sqlite',
+      database: 'lab04.sqlite',
       autoLoadEntities: true,
       synchronize: true,
     }),
